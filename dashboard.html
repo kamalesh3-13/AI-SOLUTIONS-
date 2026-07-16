@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard | Stackly — AI Automation for Business</title>
+<meta name="description" content="Your Stackly client dashboard.">
+<link rel="icon" type="image/webp" href="assets/logo-symbol.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="dash2 page-dashboard">
+
+<div class="dash2-mobile-bar">
+  <a href="index.html" class="dash2-mobile-logo">
+    <img src="assets/logo-full.webp" alt="Stackly" class="brand-logo-full">
+  </a>
+  <button class="dash2-menu-toggle" id="dash2Toggle" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+
+<div class="dash2-shell">
+
+  <aside class="dash2-sidebar" id="dash2Sidebar">
+    <div class="dash2-sidebar-top">
+      <a href="index.html" class="dash2-brand">
+        <img src="assets/logo-full.webp" alt="Stackly" class="brand-logo-full">
+      </a>
+    </div>
+
+    <div class="dash2-profile">
+      <span class="dash2-avatar js-user-initial">U</span>
+      <div>
+        <strong class="js-user-name">Client</strong>
+        <span class="dash2-role-badge js-user-role">Client</span>
+      </div>
+    </div>
+
+    <nav class="dash2-nav">
+      <span class="dash2-nav-label">Main menu</span>
+      <ul>
+        <li><a href="#" data-tab="home" class="active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v9a1 1 0 0 0 1 1h3v-6h6v6h3a1 1 0 0 0 1-1v-9"/></svg>
+          Overview
+        </a></li>
+        <li><a href="#" data-tab="about">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+          Our Team
+        </a></li>
+        <li><a href="#" data-tab="services">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          Solutions
+        </a></li>
+        <li><a href="#" data-tab="case-studies">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M9 15l2-2 2 2 3-3"/></svg>
+          Results
+        </a></li>
+        <li><a href="#" data-tab="blog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h9l7 7v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M14 5v5h5"/></svg>
+          Updates
+        </a></li>
+        <li><a href="#" data-tab="contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+          Support
+        </a></li>
+      </ul>
+    </nav>
+
+    <div class="dash2-sidebar-bottom">
+      <a href="#" class="js-logout-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        Log out
+      </a>
+    </div>
+  </aside>
+
+  <div class="dash2-overlay" id="dash2Overlay"></div>
+
+  <main class="dash2-main">
+    <div class="dash2-topbar">
+      <div>
+        <span class="dash2-greeting js-greeting">Good morning! 👋</span>
+        <h1 id="welcomeHeading">Welcome back.</h1>
+        <span class="dash2-role-sub js-role-label">Client dashboard</span>
+      </div>
+      <div class="dash2-topbar-right">
+        <span class="dash2-date">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span class="js-date">—</span>
+        </span>
+        <button class="dash2-alerts" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          Alerts
+        </button>
+      </div>
+    </div>
+
+    <div class="dash2-view" data-view="home">
+    <div class="dash2-hero-card">
+      <div class="dash2-hero-left">
+        <span class="dash2-hero-mark">S</span>
+        <div>
+          <strong>Stackly Automation</strong>
+          <span>Client portal — automation dashboard</span>
+        </div>
+      </div>
+      <div class="dash2-hero-badges">
+        <span class="badge-live">● Active</span>
+        <span class="badge-premium">★ Premium client</span>
+      </div>
+    </div>
+
+    <div class="dash2-stats reveal-stagger">
+      <div class="dash2-stat-card">
+        <div class="dash2-stat-icon">⚡</div>
+        <div class="val" data-count="312">0</div>
+        <div class="lbl">Actions taken this week</div>
+        <div class="delta">↑ 18% vs last week</div>
+      </div>
+      <div class="dash2-stat-card">
+        <div class="dash2-stat-icon">⏱</div>
+        <div class="val"><span data-count="4" data-suffix=" min">0</span></div>
+        <div class="lbl">Average first response</div>
+        <div class="delta">↑ Faster than target</div>
+      </div>
+      <div class="dash2-stat-card">
+        <div class="dash2-stat-icon">✅</div>
+        <div class="val"><span data-count="98" data-suffix="%">0%</span></div>
+        <div class="lbl">Resolved without a human</div>
+        <div class="delta">↑ 2% this month</div>
+      </div>
+      <div class="dash2-stat-card">
+        <div class="dash2-stat-icon">🤖</div>
+        <div class="val" data-count="3">0</div>
+        <div class="lbl">Agents currently live</div>
+        <div class="delta">On schedule</div>
+      </div>
+    </div>
+
+    <div class="dash2-grid">
+      <div class="dash2-panel">
+        <div class="dash2-panel-head">
+          <h3>Active workflows</h3>
+          <span class="tag">3 running</span>
+        </div>
+
+        <div class="dash2-workflow">
+          <div class="dash2-workflow-head">
+            <strong>Support ticket triage</strong>
+            <span class="status-pill on-track">Live</span>
+          </div>
+          <div class="dash2-workflow-meta">Auto-routes and resolves inbound tickets</div>
+          <div class="dash2-progress-row">
+            <div class="dash2-progress"><span style="width:92%"></span></div>
+            <span class="dash2-progress-pct">92%</span>
+          </div>
+        </div>
+
+        <div class="dash2-workflow">
+          <div class="dash2-workflow-head">
+            <strong>Order status replies</strong>
+            <span class="status-pill on-track">Live</span>
+          </div>
+          <div class="dash2-workflow-meta">Answers order and shipping questions</div>
+          <div class="dash2-progress-row">
+            <div class="dash2-progress"><span style="width:78%"></span></div>
+            <span class="dash2-progress-pct">78%</span>
+          </div>
+        </div>
+
+        <div class="dash2-workflow">
+          <div class="dash2-workflow-head">
+            <strong>Weekly performance digest</strong>
+            <span class="status-pill review">In review</span>
+          </div>
+          <div class="dash2-workflow-meta">Summarizes agent activity for your team</div>
+          <div class="dash2-progress-row">
+            <div class="dash2-progress"><span style="width:54%"></span></div>
+            <span class="dash2-progress-pct">54%</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="dash2-panel">
+        <h3 style="margin-bottom:16px;">Quick actions</h3>
+        <div class="dash2-quick-list">
+          <a href="404.html" class="dash2-quick-btn primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download report
+          </a>
+          <a href="#" class="dash2-quick-btn js-dash-tab-link" data-tab="contact">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            Schedule a call
+          </a>
+          <a href="404.html" class="dash2-quick-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            View agent logs
+          </a>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <div class="dash2-view" data-view="about" hidden>
+      <div class="dash2-panel">
+        <h3 style="margin-bottom:12px;">About Stackly</h3>
+        <p style="color:var(--text-muted); font-size:14.5px; line-height:1.7; margin-bottom:22px;">Stackly builds AI agents and automation systems that run the repetitive parts of your business, so your team can run the rest. We're a small team of engineers who'd rather ship one automation that works than ten that sort-of do.</p>
+        <div class="grid grid-2" style="gap:16px;">
+          <div class="dash2-quick-list" style="gap:0;">
+            <div class="dash2-quick-btn" style="cursor:default;"><span class="dash2-avatar" style="width:30px;height:30px;font-size:12px;">RO</span> Renn Okafor — CEO</div>
+            <div class="dash2-quick-btn" style="cursor:default;"><span class="dash2-avatar" style="width:30px;height:30px;font-size:12px;">PS</span> Priya Sundaram — CTO</div>
+          </div>
+          <div class="dash2-quick-list" style="gap:0;">
+            <div class="dash2-quick-btn" style="cursor:default;"><span class="dash2-avatar" style="width:30px;height:30px;font-size:12px;">ML</span> Marcus Lindqvist — Automation</div>
+            <div class="dash2-quick-btn" style="cursor:default;"><span class="dash2-avatar" style="width:30px;height:30px;font-size:12px;">AF</span> Ada Ferreira — Client Success</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash2-view" data-view="services" hidden>
+      <div class="dash2-panel">
+        <h3 style="margin-bottom:16px;">Our services</h3>
+        <div class="dash2-quick-list">
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> AI Chatbots &amp; Virtual Agents</div>
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> Workflow Automation</div>
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> Data Analytics &amp; Insights</div>
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> Customer Support Automation</div>
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> Sales &amp; Marketing AI</div>
+          <div class="dash2-quick-btn" style="cursor:default;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/></svg> Custom AI Integration</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash2-view" data-view="case-studies" hidden>
+      <div class="dash2-stats" style="grid-template-columns:repeat(3,1fr);">
+        <div class="dash2-stat-card">
+          <div class="lbl" style="margin-bottom:8px;">Harbor &amp; Co</div>
+          <div class="val" style="font-size:22px;">71% faster</div>
+          <div class="delta">Support backlog cut</div>
+        </div>
+        <div class="dash2-stat-card">
+          <div class="lbl" style="margin-bottom:8px;">Orbital Logistics</div>
+          <div class="val" style="font-size:22px;">24/7 coverage</div>
+          <div class="delta">Dispatch automation live</div>
+        </div>
+        <div class="dash2-stat-card">
+          <div class="lbl" style="margin-bottom:8px;">Vesta Health</div>
+          <div class="val" style="font-size:22px;">HIPAA-aware</div>
+          <div class="delta">Patient intake automated</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash2-view" data-view="blog" hidden>
+      <div class="dash2-panel">
+        <h3 style="margin-bottom:16px;">Latest from the blog</h3>
+        <div class="dash2-quick-list">
+          <div class="dash2-quick-btn" style="cursor:default;">The difference between a chatbot and an agent</div>
+          <div class="dash2-quick-btn" style="cursor:default;">How we cut a support team's backlog by 71%</div>
+          <div class="dash2-quick-btn" style="cursor:default;">A framework for deciding what to automate first</div>
+          <div class="dash2-quick-btn" style="cursor:default;">Why we test every agent in shadow mode</div>
+          <div class="dash2-quick-btn" style="cursor:default;">The hidden cost of manual data entry</div>
+          <div class="dash2-quick-btn" style="cursor:default;">What HIPAA-aware automation actually requires</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="dash2-view" data-view="contact" hidden>
+      <div class="dash2-panel">
+        <h3 style="margin-bottom:12px;">Talk to your automation engineer</h3>
+        <p style="color:var(--text-muted); font-size:14.5px; margin-bottom:22px;">Have a question about a live workflow, or want to scope a new one? Reach out and we'll get back within one business day.</p>
+        <div class="dash2-quick-list" style="max-width:360px;">
+          <div class="dash2-quick-btn" style="cursor:default;">✉️ hello@stackly.ai</div>
+          <div class="dash2-quick-btn" style="cursor:default;">💬 Slack — #stackly-support</div>
+          <a href="404.html" class="dash2-quick-btn primary">📅 Book a call</a>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

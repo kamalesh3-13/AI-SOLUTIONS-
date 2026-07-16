@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create account | Stackly — AI Automation for Business</title>
+<meta name="description" content="Create a Stackly client portal account.">
+<link rel="icon" type="image/webp" href="assets/logo-symbol.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-auth page-register">
+
+<section class="auth-section">
+  <div class="bg-grid" aria-hidden="true">
+    <span class="pulse c-green p1"></span>
+    <span class="pulse c-blue p2"></span>
+    <span class="pulse c-green p3"></span>
+    <span class="pulse c-blue p4"></span>
+    <span class="pulse c-green p5"></span>
+  </div>
+
+  <div class="auth-box reveal in">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-symbol.webp" alt="Stackly">
+    </a>
+    <span class="auth-eyebrow">Client portal</span>
+    <h1>Create your account</h1>
+    <p class="auth-sub">Set up access to your automation dashboard in under a minute.</p>
+
+    <div id="authMsg" class="auth-msg"></div>
+
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" type="text" required placeholder="Jordan Lee" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@company.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" required placeholder="At least 6 characters" autocomplete="new-password">
+      </div>
+      <div class="field">
+        <label for="confirm">Confirm password</label>
+        <input id="confirm" type="password" required placeholder="••••••••" autocomplete="new-password">
+      </div>
+      <button type="submit" class="btn btn-primary btn-block" style="margin-top:6px;">Create account</button>
+    </form>
+
+    <p class="auth-foot">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

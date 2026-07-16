@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Log in | Stackly — AI Automation for Business</title>
+<meta name="description" content="Log in to your Stackly client portal.">
+<link rel="icon" type="image/webp" href="assets/logo-symbol.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-auth page-login">
+
+<section class="auth-section">
+  <div class="bg-grid" aria-hidden="true">
+    <span class="pulse c-green p1"></span>
+    <span class="pulse c-blue p2"></span>
+    <span class="pulse c-green p3"></span>
+    <span class="pulse c-blue p4"></span>
+    <span class="pulse c-green p5"></span>
+  </div>
+
+  <div class="auth-split">
+  <div class="auth-box reveal in">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-full.webp" alt="Stackly" class="brand-logo-full">
+    </a>
+    <span class="auth-eyebrow">Client portal</span>
+    <h1>Welcome back</h1>
+    <p class="auth-sub">Log in with your email and password to reach your dashboard.</p>
+
+    <div class="role-switch" role="tablist" aria-label="Log in as">
+      <button type="button" class="role-option active" data-role="client" role="tab" aria-selected="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        Client
+      </button>
+      <button type="button" class="role-option" data-role="user" role="tab" aria-selected="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+        User
+      </button>
+    </div>
+
+    <div id="authMsg" class="auth-msg"></div>
+
+    <form id="loginForm" novalidate>
+      <input type="hidden" id="roleInput" value="client">
+      <div class="field">
+        <label for="name">Your name</label>
+        <input id="name" type="text" required placeholder="Jordan Lee" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@company.com" autocomplete="email">
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" required placeholder="••••••••" autocomplete="current-password">
+      </div>
+      <div class="field-row">
+        <label class="auth-check"><input type="checkbox" id="remember"> Remember me</label>
+        <a href="404.html" id="forgotLink">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Log in</button>
+    </form>
+
+    <p class="auth-foot">New to Stackly? <a href="register.html">Create an account</a></p>
+  </div>
+
+  <div class="auth-trust reveal in">
+    <div class="quote-card" style="margin-bottom:24px;">
+      <blockquote>"We didn't hire two extra support reps this year. Stackly's agents took the volume instead."</blockquote>
+      <div class="quote-person">
+        <div class="quote-avatar"><img src="assets/team/dana-whitfield.jpg" alt="Dana Whitfield"></div>
+        <div><strong>Dana Whitfield</strong><span>Head of Support, Harbor &amp; Co</span></div>
+      </div>
+    </div>
+    <span class="auth-trust-label">Trusted by teams at</span>
+    <div class="auth-trust-logos">
+      <img src="assets/logos/northwind-retail-badge.svg" alt="Northwind Retail">
+      <img src="assets/logos/harbor-co-badge.svg" alt="Harbor & Co">
+      <img src="assets/logos/ferroline-badge.svg" alt="Ferroline">
+      <img src="assets/logos/vesta-health-badge.svg" alt="Vesta Health">
+      <img src="assets/logos/orbital-logistics-badge.svg" alt="Orbital Logistics">
+    </div>
+  </div>
+  </div>
+</section>
+
+<script src="js/script.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>

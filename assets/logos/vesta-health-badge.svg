@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 45">
+  <rect x="2" y="6" width="30" height="30" rx="7" fill="none" stroke="#4c8bff" stroke-width="1.5" opacity="0.8"/>
+  <text x="17" y="29" text-anchor="middle" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="16" fill="#4c8bff">V</text>
+  <text x="42" y="28" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="12" letter-spacing="0.5" fill="#8fa69c">VESTA HEALTH</text>
+</svg>

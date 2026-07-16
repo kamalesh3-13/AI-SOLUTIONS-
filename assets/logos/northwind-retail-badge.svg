@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40">
+  <rect x="0" y="4" width="32" height="32" rx="8" fill="none" stroke="#35f090" stroke-width="1.5" opacity="0.8"/>
+  <text x="16" y="27" text-anchor="middle" font-family="'Space Grotesk', Arial, sans-serif" font-weight="700" font-size="15" fill="#35f090">N</text>
+  <text x="42" y="26" font-family="'JetBrains Mono', monospace" font-weight="600" font-size="13" letter-spacing="0.5" fill="#8fa69c">NORTHWIND RETAIL</text>
+</svg>
